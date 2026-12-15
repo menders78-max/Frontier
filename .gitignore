@@ -1,0 +1,7 @@
+node_modules/
+backups/
+tests/*.jpg
+tests/game.js
+tests/report.json
+Frontier-*.zip
+tests/terrain-*.png
